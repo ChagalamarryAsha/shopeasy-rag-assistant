@@ -1,0 +1,5 @@
+ShopEasy Account Help.
+To reset your password, click Forgot Password on the login page and follow the link sent to your email. The link expires after 1 hour.
+You can change your delivery address in Account Settings under Addresses.
+To delete your account, contact support. Deleting an account removes your order history permanently.
+Customer support is open Monday to Friday, 9 am to 6 pm Eastern Time, by chat or at support@shopeasy.example.

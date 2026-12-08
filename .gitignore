@@ -1,0 +1,18 @@
+# Virtual environment (never upload - everyone creates their own)
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Secrets: passwords and API keys must NEVER go to GitHub
+.env
+
+# Editor settings
+.vscode/
+.idea/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db

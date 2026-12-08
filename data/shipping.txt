@@ -1,0 +1,6 @@
+ShopEasy Shipping Information.
+Standard shipping takes 3 to 5 business days and is free on orders over 50 dollars.
+Orders under 50 dollars pay a flat shipping fee of 5.99 dollars.
+Express shipping takes 1 to 2 business days and costs 14.99 dollars.
+We ship to the United States and Canada. International shipping to other countries is not available yet.
+You receive a tracking number by email as soon as your order leaves our warehouse.

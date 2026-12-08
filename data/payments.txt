@@ -1,0 +1,5 @@
+ShopEasy Payment Options.
+We accept Visa, Mastercard, American Express, PayPal and Apple Pay.
+Buy now pay later is available through Klarna for orders between 100 and 1000 dollars, split into 4 payments.
+Your card is charged when the order ships, not when you place it.
+If a payment fails, the order is held for 48 hours so you can update your payment details.
