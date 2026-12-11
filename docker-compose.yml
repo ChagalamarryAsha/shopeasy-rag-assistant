@@ -1,0 +1,20 @@
+# Starts PostgreSQL 18 with the pgvector extension on your computer.
+#   Start:  docker compose up -d     (-d = run in the background)
+#   Stop:   docker compose down      (your data is kept in the "pgdata" volume)
+#   Wipe:   docker compose down -v   (also deletes the data)
+
+services:
+  db:
+    image: pgvector/pgvector:pg18      # official PostgreSQL image + pgvector already installed
+    container_name: rag-postgres
+    environment:
+      POSTGRES_USER: rag               # local practice credentials only -
+      POSTGRES_PASSWORD: ragpass       # never use simple passwords like this for real systems
+      POSTGRES_DB: ragdb
+    ports:
+      - "5432:5432"                    # your-computer-port:container-port (change the first to 5433 if 5432 is taken)
+    volumes:
+      - pgdata:/var/lib/postgresql     # keeps the data when the container stops
+
+volumes:
+  pgdata:
